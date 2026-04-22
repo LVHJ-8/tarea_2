@@ -1,0 +1,146 @@
+/* estilos.css - Archivo Maestro Completo */
+
+body { 
+    font-family: Arial, sans-serif; 
+    line-height: 1.6;
+}
+
+/* 1. CLASE ESTÁNDAR (Base para cajas) */
+.caja-estandar {
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+    
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* 2. ESTRUCTURA DE BLOQUES (Ejercicio 3) */
+.bloque-estructura {
+    width: 80%;
+    height: auto;
+    background-color: #f4f4f4;
+    color: #333333;
+
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* 3. CONTENEDOR PRINCIPAL (Aislado) */
+.caja-contenedor-principal {
+    display: block;
+    background-color: #ffffff;
+    
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+    
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-top-color: red;
+    
+    border-right-width: 4px;
+    border-right-style: dotted;
+    border-right-color: blue;
+    
+    border-bottom-width: 6px;
+    border-bottom-style: double;
+    border-bottom-color: green;
+    
+    border-left-width: 3px;
+    border-left-style: dashed;
+    border-left-color: black;
+    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* 4. BOTONES DE NAVEGACIÓN */
+.btn-navegacion {
+    display: inline-block;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+ 
+    margin-top: 20px;
+    margin-right: 30px;
+    margin-bottom: 40px;
+    margin-left: 50px;
+    
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+    padding-left: 25px;
+    
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 40px;
+}
+
+/* 5. RESALTADO (Corregido sin shorthand) */
+.resaltado {
+    color: #d9534f;
+    font-weight: bold;
+    text-decoration: underline;
+    background-color: #fff3cd;
+    
+    padding-top: 2px;
+    padding-right: 5px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+/* 6. OTROS */
+.boton { display: inline-block; text-decoration: none; color: black; background: #eee; padding: 10px; }
+.card { min-width: 300px; min-height: 150px; background-color: #f9f9f9; }
+nav a { margin: 10px; }
